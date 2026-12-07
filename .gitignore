@@ -1,0 +1,27 @@
+# 构建产物
+build/
+out/
+*.exe
+*.obj
+*.o
+*.a
+*.pdb
+
+# 个人运行时数据（含个人日程，不入库）
+schedule_data.json
+focus_data.json
+
+# 打包输出
+submit/
+
+# 编辑器 / 系统
+imgui.ini
+.vs/
+.vscode/
+.cache/
+__pycache__/
+*.pyc
+
+# 系统文件
+Thumbs.db
+desktop.ini
