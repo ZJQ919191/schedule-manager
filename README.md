@@ -27,11 +27,14 @@
 
 ---
 
-## 一、界面预览
+## 一、界面预览（网页版）
 
-| 周视图 | 统计面板 |
-|---|---|
-| ![周视图](screenshot.png) | ![统计](screenshot-stats.png) |
+| 周视图 | 统计面板 | 复习计划 |
+|---|---|---|
+| ![周视图](screenshot.png) | ![统计](screenshot-stats.png) | ![复习](web-review.png) |
+
+> 以上为在线体验版的真实截图，与 [在线访问链接](https://zjq919191.github.io/schedule-manager/) 完全一致。
+> 桌面版（C++ + Dear ImGui）采用相同的设计系统与布局，见 `src/`。
 
 ---
 

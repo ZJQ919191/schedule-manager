@@ -781,6 +781,14 @@ bind();
 document.getElementById("f-date").value = today();
 document.getElementById("d-date").value = today();
 renderAll();
+
+// 支持 ?tab=week|day|review|stats 直接打开指定标签页（便于演示与截图）
+(function () {
+  var m = /tab=(week|day|review|stats)/.exec(location.search);
+  if (!m) return;
+  var t = document.querySelector('.tab[data-pane="' + m[1] + '"]');
+  if (t) t.click();
+})();
 })();
 </script>
 </body>
